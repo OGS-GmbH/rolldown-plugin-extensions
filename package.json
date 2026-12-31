@@ -71,7 +71,7 @@
     "@ogs-gmbh/oxlint-presets": "^1.0.5",
     "@ogs-gmbh/vitepress-plugin-sidebar": "^1.0.3",
     "@ogs-gmbh/vitepress-theme": "^1.1.0",
-    "@oxc-project/types": "^0.123.0",
+    "@oxc-project/types": "^0.165.0",
     "@types/node": "^25.5.0",
     "eslint": "^9.39.2",
     "husky": "^9.1.7",
